@@ -1,4 +1,6 @@
-The starter kit is built to connect to MongoDB, as that's currently taught in [the database module](http://cyf-mongodb.com/). 
+The starter kit is built to connect to MongoDB, as that's currently taught in [the database module](http://cyf-mongodb.com/). If you try to visit the app, in either development or production mode, _without_ a database available, you will see an error like the following:
+
+    failed to connect to server [localhost:27017] on first connect
 
 There are two ways to provide a database, which is configured via [`server/db.js`](https://github.com/textbook/starter-kit-cyf/blob/master/server/db.js):
 
