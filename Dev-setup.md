@@ -2,12 +2,12 @@
 
 The following global tools are recommended to simplify development:
 
-  * [NVM](https://github.com/nvm-sh/nvm) - lets you manage multiple versions of Node on one machine (the version this project currently uses is in [`.nvmrc`](https://github.com/textbook/starter-kit-cyf/blob/master/.nvmrc)
-  * [`direnv`](https://direnv.net/) - lets you manage environment variables (and the active version of Node) based on the [`.envrc`](https://github.com/textbook/starter-kit-cyf/blob/master/.envrc) of the directory you're in
+  * [NVM](https://github.com/nvm-sh/nvm) - lets you manage multiple versions of Node on one machine (the version this project currently uses is in [`.nvmrc`](https://github.com/textbook/starter-kit-cyf/blob/master/.nvmrc)).
+  * [`direnv`](https://direnv.net/) - lets you manage environment variables (and the active version of Node) based on the [`.envrc`](https://github.com/textbook/starter-kit-cyf/blob/master/.envrc) of the directory you're in.
 
 ## Installation
 
- 1. [Clone](https://help.github.com/en/articles/cloning-a-repository-from-github) the repository (or your/your team's [fork](https://help.github.com/en/articles/fork-a-repo) of it) to your local machine
+ 1. [Clone](https://help.github.com/en/articles/cloning-a-repository-from-github) the repository (or your/your team's [fork](https://help.github.com/en/articles/fork-a-repo) of it) to your local machine.
 
  2. `cd` into the repository's directory on your local machine. You can run `git status` to check you're in the right place, it should say something like
     ```
