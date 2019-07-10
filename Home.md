@@ -1,1 +1,5 @@
 Welcome to the starter-kit-cyf wiki!
+
+If you're here because you've got an error, maybe it's something like the below:
+
+  - `failed to connect to server [localhost:27017] on first connect`: see [[MongoDB]]
